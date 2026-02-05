@@ -1,0 +1,12 @@
+[2026-02-03 10:00:01] INFO: User 'admin' logged in from 192.168.0.10
+[2026-02-03 10:05:22] WARN: Failed password for root from 10.0.0.5 port 22 ssh2
+[2026-02-03 10:05:25] WARN: Failed password for root from 10.0.0.5 port 22 ssh2
+[2026-02-03 10:05:30] WARN: Failed password for invalid user guest from 10.0.0.5 port 22 ssh2
+[2026-02-03 10:10:00] INFO: GET /index.html HTTP/1.1 200 from 187.54.12.30
+[2026-02-03 10:12:15] ALERT: Possible SQL Injection detected: GET /products?id=10 OR 1=1 -- from 45.122.33.4
+[2026-02-03 10:15:40] INFO: User 'julia' updated profile from 192.168.0.15
+[2026-02-03 10:20:11] ERROR: GET /download?file=../../../../etc/passwd HTTP/1.1 403 from 92.10.55.21
+[2026-02-03 10:25:00] INFO: GET /contact.php HTTP/1.1 200 from 187.54.12.30
+[2026-02-03 10:30:45] ALERT: Possible SQL Injection detected: POST /login query=SELECT * FROM users; from 45.122.33.4
+[2026-02-03 10:45:12] ERROR: GET /admin/config HTTP/1.1 404 from 172.16.254.1
+[2026-02-03 10:50:00] WARN: Failed password for admin from 10.0.0.5 port 22 ssh2
